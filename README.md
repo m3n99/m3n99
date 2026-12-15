@@ -9,6 +9,10 @@
   accent   #9C00A6   icons, graph lines
   glow     #C24BCB   card titles, typing text
   text     #8E7A96   card body text (readable in light + dark mode)
+
+  The cards, dividers and contribution graph in assets/ are built by
+  scripts/build.mjs. Change its THEME block to match, then run:
+    node scripts/build.mjs
 ═══════════════════════════════════════════════════════════════
 -->
 
@@ -25,9 +29,11 @@
 <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20RAG-9C00A6?style=for-the-badge&labelColor=0D0110" alt="Focus" />
 <img src="https://komarev.com/ghpvc/?username=m3n99&label=Profile%20views&color=6B0073&style=for-the-badge" alt="Profile views" />
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="assets/glance.svg" width="100%" alt="At a glance: 7+ years of production Flutter apps; iOS and Android releases on the App Store and Google Play; team lead, mentoring engineers; AI agents and RAG, Arabic-first with a MENA focus. Open to collaborations, freelance work and Arabic-language AI." />
+
+</div>
 
 ## About me
 
@@ -46,7 +52,7 @@ languages: العربية (native) · English (fluent)
 - Most interested in the gap between a demo that works and a system that stays up
 - Open to collaborations, freelance work, or a conversation about Arabic-language AI
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🛠️ Tech stack
 
@@ -111,53 +117,46 @@ languages: العربية (native) · English (fluent)
 </tr>
 </table>
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🚧 Building now
 
-**Arabic-first AI for MENA businesses** — retrieval over Arabic content, agent workflows, and the evaluation harness that keeps them honest. Repos land here as they go public.
+**Arabic-first AI for MENA businesses** — retrieval over Arabic content, agent workflows, and the evaluation harness that keeps them honest. More repos land here as they go public.
 
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| **[Prompt Library](https://github.com/m3n99/prompt-library)** | Open collection of prompts for real engineering work | `Markdown` |
-| **[Portfolio](https://portfolio-six-kohl-31.vercel.app/)** | Personal site — dark, 3D, motion-heavy | `Next.js 14` `R3F` `GSAP` |
+### Open source
+
+<a href="https://github.com/m3n99/flutter-ui-skills"><img src="assets/project-flutter-ui-skills.svg" width="49%" alt="flutter-ui-skills: a Claude Code plugin for Flutter UI that reads your design system, builds with it, and renders every screen to check it. Dart." /></a>
+<a href="https://github.com/m3n99/cloudinary_client"><img src="assets/project-cloudinary-client.svg" width="49%" alt="cloudinary_client: a lightweight Flutter package to upload and delete Cloudinary assets, signed or unsigned, on mobile, desktop and web. Dart." /></a>
+<a href="https://github.com/m3n99/Intervexa"><img src="assets/project-intervexa.svg" width="49%" alt="Intervexa: an AI mock-interview coach with a final score and structured feedback, LLaMA 3.3 70B on Groq. Python." /></a>
+<a href="https://github.com/m3n99/prompt-library"><img src="assets/project-prompt-library.svg" width="49%" alt="prompt-library: copy-paste prompts for real engineering work, including a code reviewer, interview trainer and blueprint generators. Markdown." /></a>
+
+🌐 **[Portfolio](https://portfolio-six-kohl-31.vercel.app/)** — personal site: dark, 3D, motion-heavy · `Next.js 14` `R3F` `GSAP`
 
 <!--
-  Add rows as projects go public. Keep the link live or drop the row —
-  a dead "#" link reads weaker than a shorter table.
+  Add a project: add an entry to PROJECTS in scripts/build.mjs, run `node scripts/build.mjs`,
+  then add a matching <a><img></a> above. Keep the link live or drop the card —
+  a dead "#" link reads weaker than a shorter row.
 
-  | **[SynapseOrbit](URL)** | Arabic/English AI customer-service platform for MENA businesses | `Next.js` `Firebase` `Gemini` |
-  | **[Intervexa](URL)** | AI mock-interview coach that scores answers and gives feedback | `Gradio` `Groq` `LLaMA` |
-  | **[AlQuds Kitchen Bot](URL)** | Bilingual restaurant assistant over a retrieval index | `OpenAI` `FAISS` `SQLite` |
+  Not public yet:
+  SynapseOrbit      Arabic/English AI customer-service platform for MENA businesses   Next.js · Firebase · Gemini
+  AlQuds Kitchen Bot  Bilingual restaurant assistant over a retrieval index           OpenAI · FAISS · SQLite
 -->
 
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub stats
 
 <div align="center">
 
+<img src="assets/contributions.svg" width="100%" alt="Contribution graph for the last year" />
+
 <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=m3n99&show_icons=true&count_private=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=C24BCB&icon_color=9C00A6&text_color=8E7A96" alt="GitHub stats" />
 
 <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=m3n99&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide=html,css&theme=midnight-purple&hide_border=true&bg_color=00000000&title_color=C24BCB&icon_color=9C00A6&text_color=8E7A96" alt="Most used languages" />
 
-<!-- <img src="https://streak-stats.demolab.com?user=m3n99&hide_border=true&background=00000000&ring=9C00A6&fire=C24BCB&currStreakNum=C24BCB&sideNums=8E7A96&currStreakLabel=C24BCB&sideLabels=8E7A96&dates=8E7A96" alt="Contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=m3n99&bg_color=00000000&color=C24BCB&line=9C00A6&point=E8D6EC&area=true&hide_border=true" alt="Contribution graph" /> -->
-
 </div>
 
-<br/>
-
-## 💭 Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=midnight-purple" alt="Dev quote" />
-
-</div>
-
-<br/>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 ## 🤝 Connect
 

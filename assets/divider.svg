@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 20" width="1000" height="20" role="img" aria-label="Section divider">
+<title>Section divider</title>
+<style>@media (prefers-reduced-motion:no-preference){.sweep{animation:sweep 12s linear infinite}@keyframes sweep{0%{transform:translateX(0)}70%,100%{transform:translateX(1160px)}}}</style>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="1000" y1="0" y2="0"><stop offset="0" stop-color="#6B0073" stop-opacity="0"/><stop offset=".25" stop-color="#6B0073" stop-opacity=".75"/><stop offset=".5" stop-color="#9C00A6"/><stop offset=".75" stop-color="#6B0073" stop-opacity=".75"/><stop offset="1" stop-color="#6B0073" stop-opacity="0"/></linearGradient><linearGradient id="p"><stop offset="0" stop-color="#C24BCB" stop-opacity="0"/><stop offset=".5" stop-color="#C24BCB"/><stop offset="1" stop-color="#C24BCB" stop-opacity="0"/></linearGradient></defs><rect x="0" y="9" width="1000" height="2" rx="1" fill="url(#g)"/><g class="sweep"><rect x="-160" y="8" width="160" height="4" rx="2" fill="url(#p)"/></g>
+</svg>
